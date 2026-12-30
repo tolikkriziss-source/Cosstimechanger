@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "cossplus",
+  "version": "0.1.0",
+  "name": "Coss Plus",
+  "environment": "client",
+  "entrypoints": { "client": ["com.cossplus.CossPlus"] },
+  "depends": { "minecraft": "~1.21.4", "fabric-api": "*" }
+}
